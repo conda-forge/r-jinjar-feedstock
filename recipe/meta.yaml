@@ -3,7 +3,7 @@
 
 package:
   name: r-jinjar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0078e8fcb255d7740c997843d661dfd1c8e9fc96d4ff3c742e5718ba3b1ea61e
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
